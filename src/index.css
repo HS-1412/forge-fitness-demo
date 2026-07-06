@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  scroll-behavior: smooth;
+}
+
+html, body {
+  overflow-x: hidden;
+}
+
+body {
+  font-family: 'Jost', sans-serif;
+  background-color: #080808;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0f0f0f;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #ff9860, #ac2c08);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #f24e0f;
+}
+
+::selection {
+  background: #f24e0f;
+  color: #ffffff;
+}
+
+@layer components {
+  .container-luxe {
+    @apply max-w-7xl mx-auto px-6 sm:px-8 lg:px-12;
+  }
+
+  .heading-xl {
+    @apply font-display font-normal text-6xl sm:text-7xl md:text-8xl leading-[0.95] tracking-tight uppercase;
+  }
+
+  .heading-lg {
+    @apply font-display font-normal text-5xl sm:text-6xl leading-tight tracking-tight uppercase;
+  }
+
+  .heading-md {
+    @apply font-display font-normal text-4xl sm:text-5xl leading-tight uppercase;
+  }
+
+  .eyebrow {
+    @apply flex items-center gap-3 uppercase tracking-[0.35em] text-xs sm:text-sm text-ember-400 font-semibold;
+  }
+
+  .eyebrow::before {
+    content: '';
+    @apply w-8 h-[2px] bg-ember-400;
+  }
+
+  .body-luxe {
+    @apply font-body text-lg sm:text-xl text-charcoal-200 leading-relaxed;
+  }
+
+  .glass-panel {
+    @apply bg-white/[0.04] backdrop-blur-xl border border-white/10 rounded-2xl;
+  }
+
+  .ember-text {
+    @apply bg-ember-gradient bg-clip-text text-transparent;
+  }
+
+  .btn-ember {
+    @apply relative inline-flex items-center justify-center gap-2 px-8 py-4 bg-ember-gradient text-white font-sans font-semibold text-sm uppercase tracking-[0.2em] rounded-full transition-all duration-500 hover:shadow-ember-lg hover:scale-[1.03] active:scale-[0.98];
+  }
+
+  .btn-outline {
+    @apply relative inline-flex items-center justify-center gap-2 px-8 py-4 border border-ember-400/60 text-ember-300 font-sans font-semibold text-sm uppercase tracking-[0.2em] rounded-full transition-all duration-500 hover:bg-ember-400/10 hover:border-ember-300 hover:scale-[1.03] active:scale-[0.98];
+  }
+
+  .input-luxe {
+    @apply w-full bg-white/5 border border-white/15 rounded-lg px-5 py-4 text-charcoal-100 placeholder:text-charcoal-400 font-sans text-sm focus:outline-none focus:border-ember-400/70 focus:bg-white/[0.07] transition-all duration-300;
+  }
+
+  .section-padding {
+    @apply py-24 sm:py-32;
+  }
+}
